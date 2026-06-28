@@ -1,0 +1,355 @@
+html{
+    scroll-behavior:smooth;
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    background: linear-gradient(
+        to bottom,
+        #ffffff,
+        #848a84,
+        #4a5d4a
+    );
+    padding-top: 80px; /* Espaço para o menu fixo */
+}
+nav{
+    display: flex;
+    align-items: center;
+    background:rgb(228, 225, 225);
+    padding:15px;
+    text-align:center;
+    justify-content:center;
+    position:center;
+    top:0;
+    z-index:100;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 5px 0;
+    z-index: 1000;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin:0 20px;
+    font-weight:bold;
+}
+nav img{
+    width: 80px;
+    height: auto;
+    flex-direction: column;
+}
+.titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.titulo img{
+     width: 150px;
+    height: auto;
+    flex-direction: column;
+}
+.titulo h1{
+    margin: 0;
+    font-size: 3rem;
+}
+.subtitulo{
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+h1{
+    text-align: center;
+    color: #222;
+}
+
+h2{
+    text-align: center;
+    color: #555;
+}
+.card-intro{
+    max-width: 800px;
+    margin: auto;
+    background: rgb(248, 248, 248);
+    padding: 10px;
+    border-radius: 25px;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card-espanha,
+.card-brasil,
+.card-franca,
+.card-alemanha,
+.card-portugal,
+.card-inglaterra,
+.card-italia,
+.card-holanda,
+.card-belgica,
+.card-croacia,
+.card-argentina{
+    background-color: white;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.card-espanha:hover,
+.card-brasil:hover,
+.card-franca:hover,
+.card-alemanha:hover,
+.card-portugal:hover,
+.card-inglaterra:hover,
+.card-italia:hover,
+.card-holanda:hover,
+.card-belgica:hover,
+.card-croacia:hover,
+.card-argentina:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+
+.card-espanha{
+    border-left: 8px solid #c60b1e;
+}
+
+.card-brasil{
+    border-left: 8px solid #009739;
+}
+
+.card-franca{
+    border-left: 8px solid #0055a4;
+}
+
+.card-alemanha{
+    border-left: 8px solid #000000;
+}
+
+.card-portugal{
+    border-left: 8px solid #046a38;
+}
+
+.card-inglaterra{
+    border-left: 8px solid #cf142b;
+}
+
+.card-italia{
+    border-left: 8px solid #008c45;
+}
+
+.card-holanda{
+    border-left: 8px solid #ff7900;
+}
+
+.card-belgica{
+    border-left: 8px solid #ffd100;
+}
+
+.card-croacia{
+    border-left: 8px solid #ff0000;
+}
+
+.card-argentina{
+    border-left: 8px solid #75aadb;
+}
+
+h3{
+    margin-top: 0;
+    font-size: 28px;
+    color: #222;
+}
+
+h4{
+    color: #666;
+    margin-bottom: 10px;
+}
+
+p{
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+}
+@media (max-width: 768px){
+
+    .titulo{
+        flex-direction: column;
+    }
+
+    .titulo h1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .titulo img{
+        width: 100px;
+    }
+
+    h3{
+        font-size: 22px;
+    }
+
+}
+footer{
+    background:#ffffff;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+.pfooter p{
+    color:rgb(0, 0, 0);
+    font-size:16px;
+    margin:0;
+}
+.intro-selecao{
+    max-width: 900px;
+    margin: 4px auto 35px;
+    padding: 40px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,0.9);
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+
+    border-top: 5px solid #171b17;
+}
+
+.intro-selecao h2{
+    font-size: 2.7rem;
+    color: #222;
+
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+}
+
+.intro-selecao p{
+    max-width: 700px;
+    margin: auto;
+
+    font-size: 18px;
+    line-height: 1.8;
+
+    color: #555;
+}
+
+.intro-selecao::after{
+    content: "";
+    display: block;
+
+    width: 620px;
+    height: 4px;
+
+    margin: 25px auto 0;
+
+    background: linear-gradient(
+        to right,
+        #364136,
+        #6a876a
+    );
+
+    border-radius: 10px;
+}
+.campo{
+    background-image: url("imagens/campo.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+}
+
+.ataque,
+.meias,
+.meio,
+.volante,
+.defesa,
+.goleiro{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:25px 0;
+}
+
+.jogador{
+    background:white;
+    padding:10px 15px;
+    border-radius:20px;
+    font-weight:bold;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+.sobre-container{
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.sobre-header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sobre-header h1{
+    font-size: 3.2rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.sobre-header p{
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.sobre-card{
+    background: rgba(255,255,255,0.92);
+    border-radius: 25px;
+    padding: 50px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+    border-top: 6px solid #364136;
+}
+
+.sobre-card h2{
+    color: #364136;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.sobre-card p{
+    font-size: 18px;
+    line-height: 1.9;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.assinatura{
+    margin-top: 40px;
+    text-align: center;
+    padding-top: 30px;
+    border-top: 2px solid #e5e5e5;
+}
+
+.assinatura span{
+    display: block;
+    color: #777;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.assinatura h3{
+    margin-top: 10px;
+    font-size: 2rem;
+    color: #364136;
+}
